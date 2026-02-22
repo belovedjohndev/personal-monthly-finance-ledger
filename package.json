@@ -1,0 +1,13 @@
+{
+  "name": "personal-monthly-finance-ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "finalize:month": "node reporting/finalize-month.js"
+  },
+  "dependencies": {
+    "pg": "8.13.1"
+  }
+}
+
